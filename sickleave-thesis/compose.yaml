@@ -1,0 +1,27 @@
+services:
+  data_pipeline:
+    build: .
+    container_name: sickleave_pipeline
+
+    volumes:
+      - ./data:/app/data
+
+    command: python -m pipeline.import_data
+
+  dashboard:
+    build: .
+    container_name: sickleave_dashboard
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      data_pipeline:
+        condition: service_completed_successfully
+    command:
+      - streamlit
+      - run
+      - app/main.py
+      - --server.address=0.0.0.0
+      - --server.port=8501

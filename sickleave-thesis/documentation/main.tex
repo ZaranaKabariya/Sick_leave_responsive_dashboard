@@ -1,0 +1,78 @@
+
+\documentclass[12pt,a4paper]{report}
+
+% Packages
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+\usepackage{csquotes}
+\usepackage[
+    backend=biber,
+    style=ieee,
+    sorting=none
+]{biblatex}
+
+\addbibresource{references.bib}
+
+\usepackage{setspace}
+\usepackage{indentfirst}
+
+% Indentation at the start of every paragraph
+\setlength{\parindent}{1.5em}
+
+% Vertical spacing between paragraphs
+\setlength{\parskip}{6pt}
+
+% Line spacing
+\onehalfspacing
+
+% Number chapters, sections, and subsections
+\setcounter{secnumdepth}{2}
+
+% Display subsections in Table of Contents
+\setcounter{tocdepth}{2}
+
+% Chapter: 1
+% Section: 1.1
+% Subsection: 1.1.1
+
+\renewcommand{\thechapter}{\arabic{chapter}}
+\renewcommand{\thesection}{\thechapter.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+
+\begin{document}
+
+% Title page
+\input{titlepage}
+
+% frompart with roman number
+\input{frontpart}
+
+\clearpage
+
+% Thesis chapters
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\include{chapters/01_introduction}
+\include{chapters/02_problem_statement}
+\include{chapters/03_state_of_the_art}
+\include{chapters/04_solution}
+\include{chapters/05_design}
+\include{chapters/06_implementation}
+\include{chapters/07_evaluation}
+\include{chapters/08_conclusion}
+
+% REFERENCES
+\clearpage
+
+\printbibliography[
+    heading=bibintoc,
+    title={References}
+]
+
+\end{document}

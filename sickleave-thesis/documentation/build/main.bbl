@@ -1,0 +1,80 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{segelNarrativeVisualizationTelling2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=da511b2ba49d6d6fcb812bcd5b4c91e6}{%
+           family={Segel},
+           familyi={S\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod}}}%
+        {{hash=c1fc05b7156dc351ceebcc7f14fe27ee}{%
+           family={Heer},
+           familyi={H\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{fullhash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{fullhashraw}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{bibnamehash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{authorbibnamehash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{authornamehash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{authorfullhash}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \strng{authorfullhashraw}{e52d58a4ab6dc5705dbfb9c7ea160066}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Data visualization is regularly promoted for its ability to reveal stories within data, yet these “data stories” differ in important ways from traditional forms of storytelling. Storytellers, especially online journalists, have increasingly been integrating visualizations into their narratives, in some cases allowing the visualization to function in place of a written story. In this paper, we systematically review the design space of this emerging class of visualizations. Drawing on case studies from news media to visualization research, we identify distinct genres of narrative visualization. We characterize these design differences, together with interactivity and messaging, in terms of the balance between the narrative flow intended by the author (imposed by graphical elements and the interface) and story discovery on the part of the reader (often through interactive exploration). Our framework suggests design strategies for narrative visualization, including promising under-explored approaches to journalistic storytelling and educational media.}
+      \field{issn}{1941-0506}
+      \field{journaltitle}{IEEE Transactions on Visualization and Computer Graphics}
+      \field{month}{11}
+      \field{number}{6}
+      \field{shorttitle}{Narrative {{Visualization}}}
+      \field{title}{Narrative {{Visualization}}: {{Telling Stories}} with {{Data}}}
+      \field{urlday}{30}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{volume}{16}
+      \field{year}{2010}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{1139\bibrangedash 1148}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/TVCG.2010.179
+      \endverb
+      \verb{file}
+      \verb /Users/pratham/Zotero/storage/QGMMI5LI/Segel and Heer - 2010 - Narrative Visualization Telling Stories with Data.pdf;/Users/pratham/Zotero/storage/YG6E4IJT/5613452.html
+      \endverb
+      \verb{urlraw}
+      \verb https://ieeexplore.ieee.org/document/5613452
+      \endverb
+      \verb{url}
+      \verb https://ieeexplore.ieee.org/document/5613452
+      \endverb
+      \keyw{case study,Data visualization,design methods,Economics,Engineering profession,Image color analysis,journalism,Media,Narrative visualization,social data analysis,storytelling,Visualization}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

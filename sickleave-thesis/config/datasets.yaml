@@ -1,0 +1,11 @@
+datasets:
+
+  sick_leave:
+    file: oecd_sick_leave.csv
+    raw_table: raw_sick_leave
+
+  unemployement:
+    file: unemloyement.csv
+    raw_table: raw_unemloyement
+    
+
